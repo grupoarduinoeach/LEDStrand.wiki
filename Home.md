@@ -27,7 +27,8 @@ obs.: Não destaque os LEDs.
 * Soldar juntos um contato gnd por LED;
 * Soldar juntos um contato 5V por LED; 
 
-[veja como ficou com os gnd soldados e os 5V com o fio posto e por soldar](https://github.com/grupoarduinoeach/LEDStrand/blob/master/10.jpg)
+Veja como ficou com os DOUT-DIN soldados, gnd soldados e 5V por soldar:
+![Veja como ficou com os DOUT-DIN soldados, gnd soldados e 5V por soldar](https://github.com/grupoarduinoeach/LEDStrand/blob/master/10.jpg)
 
 ### Conexão no arduíno
 

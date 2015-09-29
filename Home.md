@@ -3,7 +3,8 @@
 
 ### Apresentando o hardware e vídeo do resultado:
 ![LED Strand com Arduino](https://github.com/grupoarduinoeach/LEDStrand/blob/master/1.jpg)
-[video](https://www.youtube.com/watch?v=5U8oALxm-L0)
+
+[Assista ao vídeo!](https://www.youtube.com/watch?v=5U8oALxm-L0)
 
 ### Passos:
 * Instalar a biblioteca [NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) segundo seu wiki; 
